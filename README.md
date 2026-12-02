@@ -1,16 +1,31 @@
-## Hi there 👋
+## Hi, I'm Nora
 
-<!--
-**devnmoor/devnmoor** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I study Electrical & Computer Engineering at Carnegie Mellon University (B.S. 2029) and do
+multi-agent reinforcement learning research at the CMU Robotics Institute. I like building things
+that sit between hardware, machine learning and the people who use them.
 
-Here are some ideas to get you started:
+### What I'm working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Multi-agent RL research** at the CMU Robotics Institute: temporal credit assignment, PSRO and
+  empirical game-theoretic analysis, and generalization in multi-agent environments.
+- **AI / software development and localization engineering** (remote intern) at Aquila Built Health.
+- **Teaching assistant** for Introduction to Electrical & Computer Engineering at CMU.
+- **IEEE @ CMU** executive board, running social events and general body meetings.
+
+### Publication
+
+Co-author of a paper at the **2025 IEEE Global Humanitarian Technology Conference (GHTC)** on
+Global Distributed Tracking (GDT), a provenance system for medical devices. I built its user
+interface.
+
+### Projects
+
+| Project | What it is |
+| ------- | ---------- |
+| [**Anchored**](https://github.com/devnmoor/anchored) | A focus tool for ADHD that notices when you drift off your work and uses a vision model to tell you exactly where you left off. *Python, OpenAI API* |
+| [**Hidden**](https://github.com/devnmoor/hidden) | An escape-room game that builds fine motor control through precision-based puzzles. Team project. *Python* |
+| [**NestUp**](https://github.com/devnmoor/nest-up) | A move-in planner, budget engine and shopping guide for a first dorm room or home. |
+
+### Get in touch
+
+[LinkedIn](https://www.linkedin.com/in/noramoor/)
