@@ -22,6 +22,7 @@ interface.
 
 | Project | What it is |
 | ------- | ---------- |
+| [**Cruxle**](https://github.com/devnmoor/cruxle) | A 20-minute daily coach for coding interviews that teaches you to reason through problems you haven't seen, with help that fades as you improve. Live at [cruxle-two.vercel.app](https://cruxle-two.vercel.app). *TypeScript, Next.js, Supabase, Python (Pyodide)* |
 | [**Anchored**](https://github.com/devnmoor/anchored) | A focus tool for ADHD that notices when you drift off your work and uses a vision model to tell you exactly where you left off. *Python, OpenAI API* |
 | [**Hidden**](https://github.com/devnmoor/hidden) | An escape-room game that builds fine motor control through precision-based puzzles. Team project. *Python* |
 | [**NestUp**](https://github.com/devnmoor/nest-up) | A move-in planner, budget engine and shopping guide for a first dorm room or home. |
