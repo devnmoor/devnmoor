@@ -8,7 +8,7 @@ that sit between hardware, machine learning and the people who use them.
 
 - **Multi-agent RL research** at the CMU Robotics Institute: temporal credit assignment, PSRO and
   empirical game-theoretic analysis, and generalization in multi-agent environments.
-- **AI / software development and localization engineering** (remote intern) at Aquila Built Health.
+- **AI/software development and localization engineering** (remote intern) at Aquila Built Health.
 - **Teaching assistant** for Introduction to Electrical & Computer Engineering at CMU.
 - **IEEE @ CMU** executive board, running social events and general body meetings.
 
